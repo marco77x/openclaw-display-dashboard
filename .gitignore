@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arduino build artifacts
+/build/
+*.elf
+*.bin
+*.map
+*.hex
+*.o
+
+# Local/private config copies
+.env
+*.env.local
+secrets.h
+
+# Temporary
+/tmp/
+*.tmp
